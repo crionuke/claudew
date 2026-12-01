@@ -57,5 +57,5 @@ Use a machine and a token that you trust the agents with, and review each PR you
 
 ## License
 
-[MIT](LICENSE). The `frontend-design` skill in `home/.claude/skills/frontend-design/` keeps its own license
-([Apache-2.0](home/.claude/skills/frontend-design/LICENSE.txt)).
+[MIT](LICENSE). Some skills in `home/.claude/skills/` come from other projects and keep their licenses: see
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
