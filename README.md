@@ -54,3 +54,8 @@ from the other agents. It does not isolate more than that:
 - Each agent can push to each repo that the shared GitHub token reaches.
 
 Use a machine and a token that you trust the agents with, and review each PR yourself.
+
+## License
+
+[MIT](LICENSE). Some skills in `home/.claude/skills/` come from other projects and keep their licenses: see
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
