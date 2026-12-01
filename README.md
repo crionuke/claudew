@@ -54,3 +54,8 @@ from the other agents. It does not isolate more than that:
 - Each agent can push to each repo that the shared GitHub token reaches.
 
 Use a machine and a token that you trust the agents with, and review each PR yourself.
+
+## License
+
+[MIT](LICENSE). The `frontend-design` skill in `home/.claude/skills/frontend-design/` keeps its own license
+([Apache-2.0](home/.claude/skills/frontend-design/LICENSE.txt)).
